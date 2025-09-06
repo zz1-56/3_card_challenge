@@ -1,0 +1,118 @@
+.orange{
+
+    background-color: hsl(31, 77%, 52%);
+
+
+
+
+
+}
+.main{
+    width: fit-content;
+    margin: auto;
+    margin-top: 10%;
+    
+}
+.blue{
+    background-color: hsl(184, 100%, 22%);
+
+}
+.dark_green{
+    background-color: hsl(179, 100%, 13%);
+}
+
+.orange , .dark_green, .blue{
+    vertical-align: middle;
+    width: 250px;
+    height: 400px;
+    display: inline-block;
+    margin-left: -10px;
+
+
+
+}
+img{
+    padding: 30px;
+}
+p{
+    font-family: 'Big Shoulders Display', sans-serif;
+    color: hsl(0, 0%, 95%);
+    text-transform: uppercase;
+    font-size: 30px;
+    font-weight: 700;
+    padding: 30px;
+    margin-top: -35px;
+}
+.explain{
+    
+    font-family: 'Lexend Deca', sans-serif;
+    white-space: pre-line;
+    font-weight: 400;
+    color: hsla(0, 0%, 100%, 0.75);
+    font-size: 12px;
+    line-height: 1.5em;
+    text-transform: none;
+    margin-top: -60px;
+}
+
+button{
+    border: none;
+    border-radius: 25px;
+    width: 150px;
+    height: 40px;
+    margin-top: 30px;
+    margin-left: 20px;
+    font-family: 'Lexend Deca', sans-serif;
+    font-weight: 700;
+    text-transform: capitalize;   
+    cursor: pointer;
+    
+
+    
+}
+button:hover{ background-color: transparent;
+    border: 2px solid hsl(0, 0%, 95%);
+    color: hsl(0, 0%, 95%);
+    transition: 0.5s;
+}
+.b_orange{
+    color: hsl(31, 77%, 52%);
+
+}
+.b_blue{
+    color: hsl(184, 100%, 22%);
+}
+.b_dark_green{
+    color: hsl(179, 100%, 13%);
+}
+.me{
+    display: block;
+    text-align: center;
+    text-transform: capitalize;
+    /* font-size: x-large; */
+    margin-top: 20px;
+    /* font-family: 'Lexend Deca', sans-serif; */
+    /* color: black; */
+    margin-top: 50px;
+    font-style: italic;
+}
+.me,  a {
+  font-weight: 800;
+  font-size: 1rem;
+
+  background: linear-gradient(to right,
+    hsl(31, 77%, 52%),
+    hsl(184, 100%, 22%),
+    hsl(179, 100%, 13%)
+  );
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  
+
+}
+a{
+    text-decoration: underline;
+    text-decoration-color: hsl(31, 77%, 52%); 
+}
